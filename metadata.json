@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Smart Attendance System",
+  "description": "A comprehensive attendance management system with student tracking, dashboard analytics, and AI-powered image editing for profile photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
